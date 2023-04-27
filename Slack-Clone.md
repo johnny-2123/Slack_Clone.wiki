@@ -1,5 +1,3 @@
-# Slack Clone
-
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
